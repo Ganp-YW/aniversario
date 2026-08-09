@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13 Meses Juntos - Feliz Aniversario ❤️</title>
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+<body class="bg-black text-white min-h-dvh w-screen flex flex-col justify-center items-center px-4 py-8 relative overflow-x-hidden">
+
+    <!-- Deep dark ambient glowing background particles -->
+    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-[650px] h-[380px] bg-rose-600/10 blur-[140px] rounded-full pointer-events-none"></div>
+    <div class="fixed bottom-0 right-1/4 w-[550px] h-[320px] bg-purple-600/10 blur-[130px] rounded-full pointer-events-none"></div>
+    <div class="fixed top-1/3 left-1/4 w-[450px] h-[280px] bg-cyan-600/10 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <main class="w-full max-w-4xl z-10 flex flex-col gap-6">
+
+        <!-- Header Card (Dark Background with Neon Accent Badge) -->
+        <header class="text-center bg-slate-950/90 backdrop-blur-xl border border-white/10 p-6 sm:p-8 rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.8)] relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-rose-500/40 text-rose-400 text-sm font-medium mb-3 shadow-[0_0_15px_rgba(244,63,94,0.3)]">
+                <span>🐱</span>
+                <span>Gatito & Conejita</span>
+                <span>🐰</span>
+                <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white font-serif-romantic">
+                Feliz Aniversario
+            </h1>
+            <p class="mt-2 text-slate-400 text-sm sm:text-base font-light">
+                Celebrando <span class="font-semibold text-rose-400 drop-shadow-[0_0_8px_rgba(244,63,94,0.6)]">13 Meses</span> inolvidables juntos ❤️
+            </p>
+        </header>
+
+        <!-- Navigation Buttons Grid (Dark Base + Neon Accent Glowing Borders) -->
+        <nav class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3" aria-label="Secciones del aniversario">
+            
+            <button type="button" data-target="carta" 
+                class="nav-btn active-btn px-3 py-3.5 rounded-2xl bg-slate-950/90 text-rose-300 font-semibold text-sm sm:text-base border border-rose-500/60 neon-glow-rose shadow-lg hover:scale-[1.03] active:scale-95 transition-all duration-200 flex items-center justify-center gap-1.5">
+                <span>💌</span> Carta
+            </button>
+
+            <button type="button" data-target="poema" 
+                class="nav-btn px-3 py-3.5 rounded-2xl bg-slate-950/90 text-violet-300 font-semibold text-sm sm:text-base border border-violet-500/40 shadow-lg hover:border-violet-500/80 hover:neon-glow-violet hover:scale-[1.03] active:scale-95 transition-all duration-200 flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100">
+                <span>✨</span> Poema
+            </button>
+
+            <button type="button" data-target="canciones" 
+                class="nav-btn px-3 py-3.5 rounded-2xl bg-slate-950/90 text-amber-300 font-semibold text-sm sm:text-base border border-amber-500/40 shadow-lg hover:border-amber-500/80 hover:neon-glow-amber hover:scale-[1.03] active:scale-95 transition-all duration-200 flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100">
+                <span>🎵</span> Canciones
+            </button>
+
+            <button type="button" data-target="frases" 
+                class="nav-btn px-3 py-3.5 rounded-2xl bg-slate-950/90 text-cyan-300 font-semibold text-sm sm:text-base border border-cyan-500/40 shadow-lg hover:border-cyan-500/80 hover:neon-glow-cyan hover:scale-[1.03] active:scale-95 transition-all duration-200 flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100">
+                <span>💬</span> Frases
+            </button>
+
+            <button type="button" data-target="deseos" 
+                class="nav-btn px-3 py-3.5 rounded-2xl bg-slate-950/90 text-emerald-300 font-semibold text-sm sm:text-base border border-emerald-500/40 shadow-lg hover:border-emerald-500/80 hover:neon-glow-emerald hover:scale-[1.03] active:scale-95 transition-all duration-200 flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100">
+                <span>🌟</span> Deseos
+            </button>
+
+            <button type="button" data-target="propuesta" 
+                class="nav-btn px-3 py-3.5 rounded-2xl bg-slate-950/90 text-fuchsia-300 font-semibold text-sm sm:text-base border border-fuchsia-500/40 shadow-lg hover:border-fuchsia-500/80 hover:neon-glow-fuchsia hover:scale-[1.03] active:scale-95 transition-all duration-200 flex items-center justify-center gap-1.5 opacity-85 hover:opacity-100">
+                <span>💍</span> Propuesta
+            </button>
+        </nav>
+
+        <!-- Main Display Container: Equal height & layout size for all panels -->
+        <article class="bg-slate-950/90 backdrop-blur-xl border border-white/10 rounded-3xl p-6 sm:p-8 shadow-[0_25px_60px_rgba(0,0,0,0.8)] grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center min-h-[520px]">
+            
+            <!-- Column 1: Image Showcase (Fixed Aspect Square Container) -->
+            <div class="md:col-span-6 w-full flex justify-center items-center">
+                <div class="relative w-full max-w-[360px] aspect-square rounded-2xl overflow-hidden border border-slate-800 shadow-2xl shadow-black bg-black">
+                    
+                    <div id="carta-img" class="panel-img absolute inset-0 w-full h-full transition-opacity duration-300">
+                        <img src="./src/assets/carta.png" alt="Gatito blanco y negro leyendo carta con conejita blanca" class="w-full h-full object-cover">
+                    </div>
+
+                    <div id="poema-img" class="panel-img absolute inset-0 w-full h-full transition-opacity duration-300 hidden">
+                        <img src="./src/assets/poema.png" alt="Gatito blanco y negro leyendo poema con conejita blanca bajo estrellas" class="w-full h-full object-cover">
+                    </div>
+
+                    <div id="canciones-img" class="panel-img absolute inset-0 w-full h-full transition-opacity duration-300 hidden">
+                        <img src="./src/assets/canciones.png" alt="Gatito blanco y negro escuchando música con conejita blanca" class="w-full h-full object-cover">
+                    </div>
+
+                    <div id="frases-img" class="panel-img absolute inset-0 w-full h-full transition-opacity duration-300 hidden">
+                        <img src="./src/assets/frases.png" alt="Gatito blanco y negro abrazando a conejita blanca bajo cerezo" class="w-full h-full object-cover">
+                    </div>
+
+                    <div id="deseos-img" class="panel-img absolute inset-0 w-full h-full transition-opacity duration-300 hidden">
+                        <img src="./src/assets/deseos.png" alt="Gatito blanco y negro pidiendo deseo con conejita blanca y linternas" class="w-full h-full object-cover">
+                    </div>
+
+                    <div id="propuesta-img" class="panel-img absolute inset-0 w-full h-full transition-opacity duration-300 hidden">
+                        <img src="./src/assets/propuesta.png" alt="Gatito blanco y negro dando regalo de amor a conejita blanca" class="w-full h-full object-cover">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Column 2: Content Showcase (Fixed Height Area) -->
+            <div class="md:col-span-6 w-full min-h-[300px] flex flex-col justify-center">
+
+                <!-- 1. Carta -->
+                <div id="carta" class="panel fade-in space-y-4">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-rose-400 text-xs font-semibold uppercase tracking-wider border border-rose-500/40 shadow-[0_0_10px_rgba(244,63,94,0.3)]">
+                        Carta de Aniversario
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold font-serif-romantic text-rose-200">
+                        Para mi hermosa conejita 🐰❤️
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        Gracias por cada segundo, por tu sonrisa tierna y por llenar mi vida de luz en estos <span class="text-rose-400 font-semibold drop-shadow-[0_0_6px_rgba(244,63,94,0.6)]">13 meses</span>.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        Cada momento a tu lado se convierte en mi recuerdo favorito. Eres la compañera perfecta para este gatito y no hay nada que desee más que seguir caminando a tu lado.
+                    </p>
+                    <div class="pt-2 text-right">
+                        <span class="text-xs text-rose-400/90 italic font-serif-romantic">— Con todo mi amor, tu gatito 🐾</span>
+                    </div>
+                </div>
+
+                <!-- 2. Poema -->
+                <div id="poema" class="panel fade-in space-y-4 hidden">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-violet-400 text-xs font-semibold uppercase tracking-wider border border-violet-500/40 shadow-[0_0_10px_rgba(139,92,246,0.3)]">
+                        Versos del Alma
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold font-serif-romantic text-violet-200">
+                        Bajo la misma Luna ✨
+                    </h2>
+                    <div class="bg-slate-900/70 p-4 rounded-xl border border-violet-500/20 text-violet-100 font-serif-romantic italic text-sm sm:text-base leading-relaxed space-y-2">
+                        <p>Bajo el cielo estrellado y la luna brillante,</p>
+                        <p>mi corazón late fuerte por ti en cada instante.</p>
+                        <p>Eres la luz dulce que ilumina mi existir,</p>
+                        <p>13 meses juntos y mil mundos por descubrir.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Canciones -->
+                <div id="canciones" class="panel fade-in space-y-4 hidden">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-amber-400 text-xs font-semibold uppercase tracking-wider border border-amber-500/40 shadow-[0_0_10px_rgba(245,158,11,0.3)]">
+                        Nuestra Playlist Especial
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold font-serif-romantic text-amber-200">
+                        Nuestras 3 Canciones 🎵
+                    </h2>
+                    <div class="space-y-2.5">
+                        
+                        <!-- Song 1 -->
+                        <a href="https://youtu.be/jhQ4WVJwz7w?si=FOBp59HyJzVgBjua" target="_blank" rel="noopener noreferrer" 
+                            class="group p-3 bg-slate-900/80 hover:bg-slate-800/90 rounded-xl border border-amber-500/40 hover:border-amber-400 hover:neon-glow-amber flex items-center justify-between transition-all duration-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-lg bg-rose-950/80 border border-rose-500/50 flex items-center justify-center text-rose-400 text-base shadow-[0_0_10px_rgba(244,63,94,0.3)] group-hover:scale-110 transition-transform">
+                                    ▶
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white group-hover:text-amber-300 transition-colors">Tú</h4>
+                                    <p class="text-xs text-slate-400">maye</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-1.5 text-xs text-amber-400 font-medium px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-500/30">
+                                <span>Escuchar</span>
+                                <span class="text-xs">↗</span>
+                            </div>
+                        </a>
+
+                        <!-- Song 2 -->
+                        <a href="https://youtu.be/dzAwJW107nk?si=go3NNmxHQKPbrKKF" target="_blank" rel="noopener noreferrer" 
+                            class="group p-3 bg-slate-900/80 hover:bg-slate-800/90 rounded-xl border border-purple-500/40 hover:border-purple-400 hover:neon-glow-violet flex items-center justify-between transition-all duration-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-lg bg-purple-950/80 border border-purple-500/50 flex items-center justify-center text-purple-400 text-base shadow-[0_0_10px_rgba(168,85,247,0.3)] group-hover:scale-110 transition-transform">
+                                    ▶
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white group-hover:text-purple-300 transition-colors">Just One Day (하루만)</h4>
+                                    <p class="text-xs text-slate-400">BTS</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-1.5 text-xs text-purple-400 font-medium px-2.5 py-1 rounded-lg bg-purple-500/10 border border-purple-500/30">
+                                <span>Escuchar</span>
+                                <span class="text-xs">↗</span>
+                            </div>
+                        </a>
+
+                        <!-- Song 3 -->
+                        <a href="https://youtu.be/ztROkFCJSeE?si=bngEcafzbpjJ1sPQ" target="_blank" rel="noopener noreferrer" 
+                            class="group p-3 bg-slate-900/80 hover:bg-slate-800/90 rounded-xl border border-cyan-500/40 hover:border-cyan-400 hover:neon-glow-cyan flex items-center justify-between transition-all duration-200">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-lg bg-cyan-950/80 border border-cyan-500/50 flex items-center justify-center text-cyan-400 text-base shadow-[0_0_10px_rgba(6,182,212,0.3)] group-hover:scale-110 transition-transform">
+                                    ▶
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-white group-hover:text-cyan-300 transition-colors">Nobody</h4>
+                                    <p class="text-xs text-slate-400">OneRepublic</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-1.5 text-xs text-cyan-400 font-medium px-2.5 py-1 rounded-lg bg-cyan-500/10 border border-cyan-500/30">
+                                <span>Escuchar</span>
+                                <span class="text-xs">↗</span>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- 4. Frases -->
+                <div id="frases" class="panel fade-in space-y-4 hidden">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-cyan-400 text-xs font-semibold uppercase tracking-wider border border-cyan-500/40 shadow-[0_0_10px_rgba(6,182,212,0.3)]">
+                        Pensamientos
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold font-serif-romantic text-cyan-200">
+                        Palabras del Corazón 💬
+                    </h2>
+                    <ul class="space-y-3">
+                        <li class="p-3 bg-slate-900/80 rounded-xl border border-cyan-500/30 text-slate-300 text-sm flex items-start gap-2">
+                            <span class="text-cyan-400 text-lg leading-none">“</span>
+                            <span>Amarte no es una opción, es mi destino favorito día tras día.</span>
+                        </li>
+                        <li class="p-3 bg-slate-900/80 rounded-xl border border-cyan-500/30 text-slate-300 text-sm flex items-start gap-2">
+                            <span class="text-cyan-400 text-lg leading-none">“</span>
+                            <span>13 meses son solo el comienzo de nuestra hermosa eternidad.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 5. Deseos -->
+                <div id="deseos" class="panel fade-in space-y-4 hidden">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-emerald-400 text-xs font-semibold uppercase tracking-wider border border-emerald-500/40 shadow-[0_0_10px_rgba(16,185,129,0.3)]">
+                        Futuro Juntos
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold font-serif-romantic text-emerald-200">
+                        Mis Deseos Para Nosotros 🌟
+                    </h2>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-6 h-6 rounded-full bg-slate-900 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-xs shadow-[0_0_8px_rgba(16,185,129,0.4)]">✓</span>
+                            <span>Viajar a lugares mágicos tomados de la mano.</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-6 h-6 rounded-full bg-slate-900 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-xs shadow-[0_0_8px_rgba(16,185,129,0.4)]">✓</span>
+                            <span>Seguir llenando nuestros días de risas y abrazos.</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-6 h-6 rounded-full bg-slate-900 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-xs shadow-[0_0_8px_rgba(16,185,129,0.4)]">✓</span>
+                            <span>Celebrar incontables meses más de felicidad pura.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 6. Propuesta -->
+                <div id="propuesta" class="panel fade-in space-y-4 hidden">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-fuchsia-400 text-xs font-semibold uppercase tracking-wider border border-fuchsia-500/40 shadow-[0_0_10px_rgba(217,70,239,0.3)]">
+                        Pregunta Especial
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold font-serif-romantic text-fuchsia-200">
+                        ¿Una Promesa de Amor? 💍
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        ¿Me concederías la dicha de seguir construyendo momentos mágicos juntos y hacer cada día aún más especial?
+                    </p>
+                    <div id="proposal-actions" class="pt-2 flex flex-wrap gap-3">
+                        <button type="button" id="btn-yes-1" class="px-5 py-2.5 rounded-xl bg-slate-900 text-fuchsia-300 border border-fuchsia-500/60 neon-glow-fuchsia font-semibold text-sm shadow-lg hover:scale-105 active:scale-95 transition-all duration-200">
+                            ¡Sí, por siempre! ❤️
+                        </button>
+                        <button type="button" id="btn-yes-2" class="px-5 py-2.5 rounded-xl bg-slate-900 text-purple-300 border border-purple-500/60 neon-glow-violet font-semibold text-sm shadow-lg hover:scale-105 active:scale-95 transition-all duration-200">
+                            ¡Obvio que sí! 🥰
+                        </button>
+                    </div>
+                    <div id="proposal-response" class="hidden p-4 rounded-xl bg-slate-900 border border-fuchsia-500/60 text-fuchsia-300 text-center font-semibold text-base neon-glow-fuchsia animate-pulse">
+                        ¡Promesa guardada en el corazón! Te amo inmensamente 🐱💖🐰
+                    </div>
+                </div>
+
+            </div>
+        </article>
+
+        <footer class="text-center text-xs text-slate-500 py-2">
+            Gatito & Conejita • 13 Meses de Amor Incondicional
+        </footer>
+
+    </main>
+
+    <script src="./src/app.js"></script>
+</body>
+</html>

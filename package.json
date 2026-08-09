@@ -1,0 +1,17 @@
+{
+  "name": "13-meses",
+  "version": "1.0.0",
+  "description": "13 Meses Aniversario - Gatito y Conejita",
+  "main": "src/app.js",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}
